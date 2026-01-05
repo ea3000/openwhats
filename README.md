@@ -21,7 +21,7 @@ El proyecto está dividido en tres componentes principales:
 
 ---
 
-## � OpenWhats (Aplicación de Escritorio)
+## 🖥️  OpenWhats (Aplicación de Escritorio)
 
 La interfaz gráfica principal para gestionar campañas y automatización.
 
@@ -94,7 +94,7 @@ Auditoría completa de tus campañas de marketing.
 
 ---
 
-## �� OpenWhats Backend (API de WhatsApp)
+## ⚙️ OpenWhats Backend (API de WhatsApp)
 
 El backend es el motor que permite la comunicación con WhatsApp. Está escrito en Go para máximo rendimiento y concurrencia.
 
