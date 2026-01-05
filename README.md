@@ -1,27 +1,27 @@
-# ZaperEngine
+# OpenWhats
 
-ZaperEngine es una solución integral para la automatización de marketing y mensajería en WhatsApp. Este repositorio contiene el código fuente completo del ecosistema ZaperEngine, incluyendo el backend de automatización, la interfaz de escritorio y el panel de administración web.
+OpenWhats es una solución integral para la automatización de marketing y mensajería en WhatsApp. Este repositorio contiene el código fuente completo del ecosistema OpenWhats, incluyendo el backend de automatización, la interfaz de escritorio y el panel de administración web.
 
 ## 📂 Estructura del Proyecto
 
 El proyecto está dividido en tres componentes principales:
 
-1.  **Backend (Go)** (`/backend`):
+1.  **OpenWhats Backend (Go)** (`/backend`):
     *   Núcleo del sistema de automatización basado en la librería `whatsmeow`.
     *   Expone una API REST y WebSocket para controlar sesiones de WhatsApp.
     *   Maneja el envío de mensajes, gestión de grupos y eventos en tiempo real.
 
-2.  **BotmasterPro (VB.NET)** (`/BotmasterPro`):
+2.  **OpenWhats (VB.NET)** (`/OpenWhats`):
     *   Aplicación de escritorio para Windows.
     *   Interfaz gráfica para gestión de campañas, respuestas automáticas y configuración de cuentas.
 
-3.  **ZaperPanel (PHP)** (`/ZaperPanel`):
+3.  **OpenWhats Panel (PHP)** (`/OpenWhatsPanel`):
     *   Panel web para administración de licencias y usuarios.
     *   API para validación de clientes.
 
 ---
 
-## � BotmasterPro (Aplicación de Escritorio)
+## � OpenWhats (Aplicación de Escritorio)
 
 La interfaz gráfica principal para gestionar campañas y automatización.
 
@@ -94,7 +94,7 @@ Auditoría completa de tus campañas de marketing.
 
 ---
 
-## �� Backend (API de WhatsApp)
+## �� OpenWhats Backend (API de WhatsApp)
 
 El backend es el motor que permite la comunicación con WhatsApp. Está escrito en Go para máximo rendimiento y concurrencia.
 
