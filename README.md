@@ -1,21 +1,21 @@
 # OpenWhats
 
-OpenWhats es una solución integral para la automatización de marketing y mensajería en WhatsApp. Este repositorio contiene el código fuente completo del ecosistema OpenWhats, incluyendo el backend de automatización, la interfaz de escritorio y el panel de administración web.
+OpenWhats es una solución integral para la automatización de marketing y mensajería en WhatsApp. Este repositorio contiene documentación técnica, ejemplos de arquitectura y material demostrativo del ecosistema OpenWhats.
 
 ## 📂 Estructura del Proyecto
 
 El proyecto está dividido en tres componentes principales:
 
-1.  **OpenWhats Backend (Go)** (`/backend`):
+1.  **OpenWhats Backend (Go)**:
     *   Núcleo del sistema de automatización basado en la librería `whatsmeow`.
     *   Expone una API REST y WebSocket para controlar sesiones de WhatsApp.
     *   Maneja el envío de mensajes, gestión de grupos y eventos en tiempo real.
 
-2.  **OpenWhats (VB.NET)** (`/OpenWhats`):
+2.  **OpenWhats (VB.NET)**:
     *   Aplicación de escritorio para Windows.
     *   Interfaz gráfica para gestión de campañas, respuestas automáticas y configuración de cuentas.
 
-3.  **OpenWhats Panel (PHP)** (`/OpenWhatsPanel`):
+3.  **OpenWhats Panel (PHP)**:
     *   Panel web para administración de licencias y usuarios.
     *   API para validación de clientes.
 
@@ -43,13 +43,13 @@ Responde automáticamente a tus clientes 24/7.
     *   **System Prompt:** Define la personalidad y conocimientos del bot (ej: "Eres un asistente de ventas de zapatos...").
     *   **Contexto:** El bot recuerda el hilo de la conversación.
 
-#### 🔍 Filtro de Números (Validator)
+#### 🔍 Funciones de validación y organización de bases de contactos. (Filtrar Numeros)
 Limpia tus bases de datos antes de enviar.
 *   **Verificación Real:** Consulta directamente a los servidores de WhatsApp para confirmar si un número existe.
 *   **Importación Flexible:** Carga contactos desde archivos (CSV, TXT, Excel), Contactos de Google, o genera rangos numéricos secuenciales.
 *   **Exportación:** Separa automáticamente números válidos e inválidos.
 
-#### 🔥 Calentador de Cuentas (Warmer)
+#### 🔥 Herramientas de optimización de uso y buenas prácticas operativas. (Preparar Cuentas)
 Herramienta para aumentar la reputación de cuentas nuevas.
 *   Simula conversaciones naturales entre tus propias cuentas conectadas.
 *   Genera historial de chat automáticamente para reducir el riesgo de bloqueo en cuentas nuevas.
@@ -80,7 +80,7 @@ Mantén activas tus cuentas publicando historias (estados) de forma masiva.
 *   **Soporte Multimedia:** Sube imágenes (JPG, PNG) y videos (MP4) directamente desde tu PC.
 *   **Estados de Texto:** Crea estados de texto con fondo de color para anuncios rápidos.
 
-#### 👨‍👩‍👧‍👦 Extractor de Grupos (Group Grabber)
+#### 👨‍👩‍👧‍👦 Herramientas de gestión y análisis de audiencias. (Group Grabber)
 Herramienta potente para obtener contactos segmentados de grupos de WhatsApp.
 *   **Escaneo de Grupos:** Detecta todos los grupos a los que pertenecen tus cuentas conectadas.
 *   **Extracción de Miembros:** Obtén la lista completa de participantes (IDs de usuario) de cualquier grupo seleccionado.
@@ -195,4 +195,11 @@ Conéctate a `ws://localhost:8088/ws?device_id={device_id}` para recibir actuali
 
 ## ⚠️ Aviso Legal
 
-Este código es para fines educativos y de investigación. Este proyecto no está afiliado, asociado, autorizado, respaldado ni conectado oficialmente de ninguna manera con WhatsApp LLC o cualquiera de sus subsidiarias o afiliadas. El uso de automatización en WhatsApp debe cumplir con sus Términos de Servicio.
+Este repositorio es únicamente informativo y demostrativo.
+No incluye sistemas productivos ni herramientas operativas.
+
+OpenWhats es una plataforma independiente y no está afiliada,
+asociada ni respaldada por WhatsApp LLC.
+
+El uso de cualquier herramienta de mensajería debe cumplir
+con las leyes locales y los términos de servicio de cada plataforma.
